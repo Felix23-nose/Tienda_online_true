@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda_felix</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  
+</head>
+
+<body>
+
+<!--navbar:-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand" href="#">Only millionaires 💎</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="menu">
+
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#productos">Coleccion</a></li>
+        <li class="nav-item"><a class="nav-link" href="#ofertas">Ofertas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+
+    </div>
+
+    <span class="text-white">Carrito 🛒 </span>
+
+  </div>
+</nav>
+
+<!--hero/carousel:-->
+<div id="ofertas" class="carousel slide mt-5 pt-4" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="img/TIENDA_SI.jpg" class="d-block w-100">
+      <div class="carousel-caption">
+        <h2 >Elegancia que brilla contigo</h2>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="img/TIENDA_SI_2.jpg" class="d-block w-100">
+      <div class="carousel-caption">
+        <h3>LAS MEJORES JOYAS</h3>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!--productos:-->
+<div id="productos" class="container my-5">
+
+  <h2 class="text-center mb-4">Coleccion</h2>
+
+  <div class="row">
+
+    <div class="col-12 col-md-6 col-lg-3 mb-4">
+      <div class="card">
+        <img src="img/anillo_de_oro.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Anillo de oro</h5>
+          <p>40000€</p>
+
+          <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modal1">
+            Ver detalle
+          </button>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-12 col-md-6 col-lg-3 mb-4">
+      <div class="card">
+        <img src="img/collar_de_diamante_2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Collar de diamante PREMIUM</h5>
+          <p>50000€</p>
+
+          <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modal1">
+            Ver detalle
+          </button>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-12 col-md-6 col-lg-3 mb-4">
+      <div class="card">
+        <img src="img/pulsera_de_plata.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Pulsera de plata</h5>
+          <p>30000€</p>
+
+          <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modal1">
+            Ver detalle
+          </button>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-12 col-md-6 col-lg-3 mb-4">
+      <div class="card">
+        <img src="img/reloj_de_oro.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Reloj de oro SUPER PREMIUM</h5>
+          <p>1€</p>
+
+          <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modal1">
+            Ver detalle
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!--newslettern-->
+<div class="container my-5" id="contacto">
+
+  <h3>¡Suscribete a ofertas exclusivas!</h3>
+  <p>O para poder ganar uno de nuestros articulos ¡GRATIS!</p>
+
+  <form>
+
+    <input type="email" class="form-control mb-2" placeholder="Tu email">
+
+    <button type="button" class="btn btn-success" >
+      Suscribirme
+    </button>
+
+  </form>
+
+</div>
+
+<!--footer-->
+<footer class="bg-dark text-white text-center p-4">
+
+  <p>💎💎</p>
+
+</footer>
+
+<!--modal:-->
+<div class="modal fade" id="modal1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5>Detalle del producto:</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        ¡El mejor producto que podras adquirir!
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!--toast:-->
+<div class="position-fixed bottom-0 end-0 p-3">
+
+  <div id="toast" class="toast">
+    <div class="toast-body">
+      Suscripción realizada
+    </div>
+  </div>
+
+</div>
+
+<script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
